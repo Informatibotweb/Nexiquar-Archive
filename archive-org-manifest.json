@@ -53,10 +53,10 @@
     "files": [
       "NexiCarte-1.9.0-Android.apk"
     ],
-    "status": "download diretto disponibile, da caricare anche su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "",
-    "archiveUrl": "",
-    "downloadUrl": "https://github.com/Informatibotweb/NexiCarte/releases/download/v1.9.0/NexiCarte-1.9.0-Android.apk",
+    "archiveUrl": "https://archive.org/details/nexiquar-nexicarte",
+    "downloadUrl": "https://archive.org/download/nexiquar-nexicarte/NexiCarte-1.9.0-Android.apk",
     "directDownloadPattern": "https://archive.org/download/nexiquar-nexicarte/NexiCarte-1.9.0-Android.apk"
   },
   {
@@ -100,7 +100,7 @@
     "directDownloadPattern": "https://archive.org/download/nexiquar-nexibot-caccia-alle-orbite/Nexibot-Caccia-alle-Orbite-9.1.2.apk"
   },
   {
-    "identifier": "nexiquar-nexiquar-launcher",
+    "identifier": "nexiquar-launcher",
     "title": "Nexiquar Launcher",
     "description": "Launcher Nexiquar scaricabile.",
     "creator": "Nexiquar",
@@ -111,16 +111,16 @@
     "platform": "Android",
     "category": "Launcher",
     "files": [
-      "Nexiquar-Launcher-1.4.3.apk"
+      "Nexiquar-Launcher-1.4.3-Android.apk"
     ],
-    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-launcher/Nexiquar-Launcher-1.4.3.apk"
+    "archiveUrl": "https://archive.org/details/nexiquar-launcher",
+    "downloadUrl": "https://archive.org/download/nexiquar-launcher/Nexiquar-Launcher-1.4.3-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-launcher/Nexiquar-Launcher-1.4.3-Android.apk"
   },
   {
-    "identifier": "nexiquar-nexiquar-store-app",
+    "identifier": "nexiquar-store-app",
     "title": "Nexiquar Store (app)",
     "description": "App Nexiquar Store scaricabile (non il sito web).",
     "creator": "Nexiquar",
@@ -131,16 +131,16 @@
     "platform": "Android",
     "category": "App",
     "files": [
-      "Nexiquar-Store-1.4.0.apk"
+      "Nexiquar-Store-1.4.0-Android.apk"
     ],
-    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-store-app/Nexiquar-Store-1.4.0.apk"
+    "archiveUrl": "https://archive.org/details/nexiquar-store-app",
+    "downloadUrl": "https://archive.org/download/nexiquar-store-app/Nexiquar-Store-1.4.0-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-store-app/Nexiquar-Store-1.4.0-Android.apk"
   },
   {
-    "identifier": "nexiquar-nexiquar-web-apps",
+    "identifier": "nexiquar-web-apps",
     "title": "Nexiquar Web Apps",
     "description": "App Nexiquar Web Apps, se pacchetto scaricabile confermato.",
     "creator": "Nexiquar",
@@ -151,13 +151,13 @@
     "platform": "Android (da verificare)",
     "category": "App",
     "files": [
-      "Nexiquar-Web-Apps-1.0.8.apk"
+      "Nexiquar-Web-Apps-1.0.8-Nexiquar-Android.apk"
     ],
-    "status": "da verificare che sia app scaricabile, poi caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "Confermare pacchetto installabile; se solo web, rimuovere dal catalogo",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-web-apps/Nexiquar-Web-Apps-1.0.8.apk"
+    "archiveUrl": "https://archive.org/details/nexiquar-web-apps",
+    "downloadUrl": "https://archive.org/download/nexiquar-web-apps/Nexiquar-Web-Apps-1.0.8-Nexiquar-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-web-apps/Nexiquar-Web-Apps-1.0.8-Nexiquar-Android.apk"
   },
   {
     "identifier": "nexiquar-nexiquar-suite-launcher",
@@ -200,84 +200,84 @@
     "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-drive/Nexiquar-Drive-1.8.5.apk"
   },
   {
-    "identifier": "nexiquar-nexiword",
+    "identifier": "nexiquar-nexiword-mini",
     "title": "NexiWord",
     "description": "App documenti NexiOffice scaricabile.",
     "creator": "Nexiquar",
     "mediatype": "software",
     "collection": "opensource_software",
     "icon": "📄",
-    "version": "1.0.2",
-    "platform": "Linux / Windows / macOS / Android",
+    "version": "Mini 1.3.0",
+    "platform": "Android",
     "category": "Office",
     "files": [
-      "NexiWord-1.0.2.zip"
+      "NexiWord-Mini-1.3.0-Android.apk"
     ],
-    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "Verificare file per piattaforma",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiword/NexiWord-1.0.2.zip"
+    "archiveUrl": "https://archive.org/details/nexiquar-nexiword-mini",
+    "downloadUrl": "https://archive.org/download/nexiquar-nexiword-mini/NexiWord-Mini-1.3.0-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiword-mini/NexiWord-Mini-1.3.0-Android.apk"
   },
   {
-    "identifier": "nexiquar-nexideck",
+    "identifier": "nexiquar-nexideck-mini",
     "title": "NexiDeck",
     "description": "App presentazioni NexiOffice scaricabile.",
     "creator": "Nexiquar",
     "mediatype": "software",
     "collection": "opensource_software",
     "icon": "📊",
-    "version": "1.0.2",
-    "platform": "Linux / Windows / macOS / Android",
+    "version": "Mini 1.3.0",
+    "platform": "Android",
     "category": "Office",
     "files": [
-      "NexiDeck-1.0.2.zip"
+      "NexiDeck-Mini-1.3.0-Android.apk"
     ],
-    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "Verificare file per piattaforma",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexideck/NexiDeck-1.0.2.zip"
+    "archiveUrl": "https://archive.org/details/nexiquar-nexideck-mini",
+    "downloadUrl": "https://archive.org/download/nexiquar-nexideck-mini/NexiDeck-Mini-1.3.0-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexideck-mini/NexiDeck-Mini-1.3.0-Android.apk"
   },
   {
-    "identifier": "nexiquar-nexigrid",
+    "identifier": "nexiquar-nexigrid-mini",
     "title": "NexiGrid",
     "description": "App fogli di calcolo NexiOffice scaricabile.",
     "creator": "Nexiquar",
     "mediatype": "software",
     "collection": "opensource_software",
     "icon": "🧮",
-    "version": "1.0.2",
-    "platform": "Linux / Windows / macOS / Android",
+    "version": "Mini 1.3.0",
+    "platform": "Android",
     "category": "Office",
     "files": [
-      "NexiGrid-1.0.2.zip"
+      "NexiGrid-Mini-1.3.0-Android.apk"
     ],
-    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "Verificare file per piattaforma",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexigrid/NexiGrid-1.0.2.zip"
+    "archiveUrl": "https://archive.org/details/nexiquar-nexigrid-mini",
+    "downloadUrl": "https://archive.org/download/nexiquar-nexigrid-mini/NexiGrid-Mini-1.3.0-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexigrid-mini/NexiGrid-Mini-1.3.0-Android.apk"
   },
   {
-    "identifier": "nexiquar-nexipdf",
+    "identifier": "nexiquar-nexipdf-mini",
     "title": "NexiPDF",
     "description": "App PDF NexiOffice scaricabile.",
     "creator": "Nexiquar",
     "mediatype": "software",
     "collection": "opensource_software",
     "icon": "📕",
-    "version": "1.0.1",
-    "platform": "Linux / Windows / macOS / Android",
+    "version": "Mini 1.2.0",
+    "platform": "Android",
     "category": "Office",
     "files": [
-      "NexiPDF-1.0.1.zip"
+      "NexiPDF-Mini-1.2.0-Android.apk"
     ],
-    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "Verificare file per piattaforma",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexipdf/NexiPDF-1.0.1.zip"
+    "archiveUrl": "https://archive.org/details/nexiquar-nexipdf-mini",
+    "downloadUrl": "https://archive.org/download/nexiquar-nexipdf-mini/NexiPDF-Mini-1.2.0-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexipdf-mini/NexiPDF-Mini-1.2.0-Android.apk"
   },
   {
     "identifier": "nexiquar-nexioffice-android-mini",
@@ -300,7 +300,7 @@
     "directDownloadPattern": "https://archive.org/download/nexiquar-nexioffice-android-mini/NexiOffice-Android-Mini-1.3.0.apk"
   },
   {
-    "identifier": "nexiquar-quar-ai-native",
+    "identifier": "nexiquar-quar-ai",
     "title": "Quar AI (app nativa)",
     "description": "App nativa Quar AI di Nexiquar (non la chat web).",
     "creator": "Nexiquar",
@@ -311,13 +311,13 @@
     "platform": "Android (da verificare)",
     "category": "App AI",
     "files": [
-      "Quar-AI-1.1.0.apk"
+      "Quar-AI-1.1.0-Android.apk"
     ],
-    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "Verificare piattaforma e assenza chiavi API incorporate",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-quar-ai-native/Quar-AI-1.1.0.apk"
+    "archiveUrl": "https://archive.org/details/nexiquar-quar-ai",
+    "downloadUrl": "https://archive.org/download/nexiquar-quar-ai/Quar-AI-1.1.0-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-quar-ai/Quar-AI-1.1.0-Android.apk"
   },
   {
     "identifier": "nexiquar-linkloopchat-app",
