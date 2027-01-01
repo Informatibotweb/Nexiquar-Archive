@@ -1,0 +1,26 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexiquar Archive — app NX scaricabili</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;color:#1d1d1f;background:linear-gradient(160deg,#fdfdff,#eef4ff 45%,#fff0f6);min-height:100vh}
+header{max-width:1100px;margin:auto;padding:56px 20px 10px;text-align:center}
+h1{font-size:clamp(40px,7vw,72px);margin:0;letter-spacing:-.03em;background:linear-gradient(90deg,#000,#0071e3,#7d2ae8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#6e6e73;font-size:19px;max-width:640px;margin:14px auto}
+.bar{max-width:1100px;margin:18px auto;padding:0 20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+input,select{font:inherit;padding:12px 18px;border-radius:999px;border:1px solid rgba(0,0,0,.08);background:rgba(255,255,255,.75);backdrop-filter:blur(18px);box-shadow:0 8px 30px rgba(0,0,0,.06)}
+input{flex:1;min-width:240px;max-width:520px}
+.grid{max-width:1100px;margin:auto;padding:14px 20px 60px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:rgba(255,255,255,.68);backdrop-filter:blur(22px) saturate(1.6);border:1px solid rgba(255,255,255,.9);border-radius:28px;padding:22px;box-shadow:0 18px 45px rgba(31,38,135,.10);display:flex;flex-direction:column;gap:8px}
+.icon{font-size:44px}.card h2{margin:0;font-size:21px;letter-spacing:-.01em}.desc{color:#515154;flex:1;line-height:1.45}
+.meta{color:#86868b;font-size:13px}.status{font-size:12px;font-weight:600;color:#b25000}.status.ok{color:#248a3d}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+a.btn{text-decoration:none;padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;background:#0071e3;color:#fff}
+a.btn.ghost{background:rgba(0,113,227,.1);color:#0071e3}
+span.btn{padding:10px 16px;border-radius:999px;font-weight:600;font-size:14px;background:rgba(0,0,0,.06);color:#86868b}
+footer{text-align:center;color:#86868b;padding:0 20px 40px;font-size:14px}
+</style></head><body>
+<header><h1>Nexiquar Archive</h1><p class="sub">Solo app Nexiquar da scaricare, installare e avviare sui tuoi dispositivi. Niente siti web semplici.</p></header>
+<div class="bar"><input id="q" type="search" placeholder="Cerca un’app NX…" aria-label="Cerca">
+<select id="cat" aria-label="Categoria"><option value="">Tutte le categorie</option></select></div>
+<main class="grid" id="grid"></main>
+<footer>© <span id="y"></span> Nexiquar™ Corporation — Catalogo aggiornato da un unico file: <code>catalog.js</code></footer>
+<script src="catalog.js"></script><script src="app.js"></script></body></html>

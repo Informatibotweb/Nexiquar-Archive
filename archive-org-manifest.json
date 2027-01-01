@@ -1,0 +1,442 @@
+[
+  {
+    "identifier": "nexiquar-nexiquar-live-subtitles",
+    "title": "Nexiquar Live Subtitles",
+    "description": "Estensione Chrome: sottotitoli live dall'audio, gratis e on-device, turco → croato. Si scarica lo ZIP e si carica in Chrome.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "💬",
+    "version": "1.0.0",
+    "platform": "Chrome / Chromium",
+    "category": "Estensioni",
+    "files": [
+      "nexiquar-live-subtitles.zip"
+    ],
+    "status": "pronto da caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-live-subtitles/nexiquar-live-subtitles.zip"
+  },
+  {
+    "identifier": "nexiquar-lunalauncher",
+    "title": "LunaLauncher",
+    "description": "Launcher Android Liquid Glass ispirato a iOS, da installare e avviare sul telefono.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🌙",
+    "version": "3.1",
+    "platform": "Android",
+    "category": "Launcher",
+    "files": [
+      "LunaLauncher.apk"
+    ],
+    "status": "pronto da caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-lunalauncher/LunaLauncher.apk"
+  },
+  {
+    "identifier": "nexiquar-nexicarte",
+    "title": "NexiCarte",
+    "description": "App Android cassaforte locale cifrata per documenti e carte; copie private, non sostituisce gli originali.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "💳",
+    "version": "1.9.0",
+    "platform": "Android",
+    "category": "App",
+    "files": [
+      "NexiCarte-1.9.0-Android.apk"
+    ],
+    "status": "download diretto disponibile, da caricare anche su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "https://github.com/Informatibotweb/NexiCarte/releases/download/v1.9.0/NexiCarte-1.9.0-Android.apk",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexicarte/NexiCarte-1.9.0-Android.apk"
+  },
+  {
+    "identifier": "nexiquar-nx-remote",
+    "title": "NX Remote",
+    "description": "App/pacchetto per controllare il Mac da altri dispositivi, password permanente.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🖥️",
+    "version": "prototipo WebRTC",
+    "platform": "macOS",
+    "category": "App",
+    "files": [
+      "NX-Remote-WebRTC.zip"
+    ],
+    "status": "pronto da caricare su archive.org",
+    "specialCheck": "Verificare pacchetto senza segreti/config personali",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nx-remote/NX-Remote-WebRTC.zip"
+  },
+  {
+    "identifier": "nexiquar-nexibot-caccia-alle-orbite",
+    "title": "Nexibot: Caccia alle Orbite",
+    "description": "Gioco Nexibot scaricabile da installare e avviare sul dispositivo.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🤖",
+    "version": "9.1.2",
+    "platform": "Android",
+    "category": "Giochi",
+    "files": [
+      "Nexibot-Caccia-alle-Orbite-9.1.2.apk"
+    ],
+    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexibot-caccia-alle-orbite/Nexibot-Caccia-alle-Orbite-9.1.2.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiquar-launcher",
+    "title": "Nexiquar Launcher",
+    "description": "Launcher Nexiquar scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🚀",
+    "version": "1.4.3",
+    "platform": "Android",
+    "category": "Launcher",
+    "files": [
+      "Nexiquar-Launcher-1.4.3.apk"
+    ],
+    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-launcher/Nexiquar-Launcher-1.4.3.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiquar-store-app",
+    "title": "Nexiquar Store (app)",
+    "description": "App Nexiquar Store scaricabile (non il sito web).",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🛍️",
+    "version": "1.4.0",
+    "platform": "Android",
+    "category": "App",
+    "files": [
+      "Nexiquar-Store-1.4.0.apk"
+    ],
+    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-store-app/Nexiquar-Store-1.4.0.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiquar-web-apps",
+    "title": "Nexiquar Web Apps",
+    "description": "App Nexiquar Web Apps, se pacchetto scaricabile confermato.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🧩",
+    "version": "1.0.8",
+    "platform": "Android (da verificare)",
+    "category": "App",
+    "files": [
+      "Nexiquar-Web-Apps-1.0.8.apk"
+    ],
+    "status": "da verificare che sia app scaricabile, poi caricare su archive.org",
+    "specialCheck": "Confermare pacchetto installabile; se solo web, rimuovere dal catalogo",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-web-apps/Nexiquar-Web-Apps-1.0.8.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiquar-suite-launcher",
+    "title": "Nexiquar Suite Launcher",
+    "description": "Suite Launcher Nexiquar scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🗂️",
+    "version": "—",
+    "platform": "Android (da verificare)",
+    "category": "Launcher",
+    "files": [
+      "Nexiquar-Suite-Launcher.apk"
+    ],
+    "status": "pacchetto e versione da raccogliere, poi caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-suite-launcher/Nexiquar-Suite-Launcher.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiquar-drive",
+    "title": "Nexiquar Drive",
+    "description": "App Nexiquar Drive scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "☁️",
+    "version": "1.8.5",
+    "platform": "Android",
+    "category": "App",
+    "files": [
+      "Nexiquar-Drive-1.8.5.apk"
+    ],
+    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-drive/Nexiquar-Drive-1.8.5.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiword",
+    "title": "NexiWord",
+    "description": "App documenti NexiOffice scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "📄",
+    "version": "1.0.2",
+    "platform": "Linux / Windows / macOS / Android",
+    "category": "Office",
+    "files": [
+      "NexiWord-1.0.2.zip"
+    ],
+    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "specialCheck": "Verificare file per piattaforma",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiword/NexiWord-1.0.2.zip"
+  },
+  {
+    "identifier": "nexiquar-nexideck",
+    "title": "NexiDeck",
+    "description": "App presentazioni NexiOffice scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "📊",
+    "version": "1.0.2",
+    "platform": "Linux / Windows / macOS / Android",
+    "category": "Office",
+    "files": [
+      "NexiDeck-1.0.2.zip"
+    ],
+    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "specialCheck": "Verificare file per piattaforma",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexideck/NexiDeck-1.0.2.zip"
+  },
+  {
+    "identifier": "nexiquar-nexigrid",
+    "title": "NexiGrid",
+    "description": "App fogli di calcolo NexiOffice scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🧮",
+    "version": "1.0.2",
+    "platform": "Linux / Windows / macOS / Android",
+    "category": "Office",
+    "files": [
+      "NexiGrid-1.0.2.zip"
+    ],
+    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "specialCheck": "Verificare file per piattaforma",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexigrid/NexiGrid-1.0.2.zip"
+  },
+  {
+    "identifier": "nexiquar-nexipdf",
+    "title": "NexiPDF",
+    "description": "App PDF NexiOffice scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "📕",
+    "version": "1.0.1",
+    "platform": "Linux / Windows / macOS / Android",
+    "category": "Office",
+    "files": [
+      "NexiPDF-1.0.1.zip"
+    ],
+    "status": "pacchetti da raccogliere e caricare su archive.org",
+    "specialCheck": "Verificare file per piattaforma",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexipdf/NexiPDF-1.0.1.zip"
+  },
+  {
+    "identifier": "nexiquar-nexioffice-android-mini",
+    "title": "NexiOffice Android Mini",
+    "description": "Versione Android Mini di NexiOffice, da installare sul telefono.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "📱",
+    "version": "1.3.0",
+    "platform": "Android",
+    "category": "Office",
+    "files": [
+      "NexiOffice-Android-Mini-1.3.0.apk"
+    ],
+    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexioffice-android-mini/NexiOffice-Android-Mini-1.3.0.apk"
+  },
+  {
+    "identifier": "nexiquar-quar-ai-native",
+    "title": "Quar AI (app nativa)",
+    "description": "App nativa Quar AI di Nexiquar (non la chat web).",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🧠",
+    "version": "1.1.0",
+    "platform": "Android (da verificare)",
+    "category": "App AI",
+    "files": [
+      "Quar-AI-1.1.0.apk"
+    ],
+    "status": "pacchetto da raccogliere e caricare su archive.org",
+    "specialCheck": "Verificare piattaforma e assenza chiavi API incorporate",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-quar-ai-native/Quar-AI-1.1.0.apk"
+  },
+  {
+    "identifier": "nexiquar-linkloopchat-app",
+    "title": "LinkLoopChat (app)",
+    "description": "App LinkLoopChat scaricabile (non il sito web).",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🔗",
+    "version": "1.3.0",
+    "platform": "Android (da verificare)",
+    "category": "App",
+    "files": [
+      "LinkLoopChat-1.3.0.apk"
+    ],
+    "status": "⚠️ controllo speciale prima di archive.org",
+    "specialCheck": "⚠️ Verificare credenziali/token incorporati nel pacchetto prima di qualsiasi upload",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-linkloopchat-app/LinkLoopChat-1.3.0.apk"
+  },
+  {
+    "identifier": "nexiquar-hyperos-4-launcher",
+    "title": "HyperOS 4 Launcher",
+    "description": "Launcher HyperOS 4 scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🏠",
+    "version": "96.0.0",
+    "platform": "Android",
+    "category": "Launcher",
+    "files": [
+      "HyperOS-4-Launcher-96.0.0.apk"
+    ],
+    "status": "⚠️ controllo speciale prima di archive.org",
+    "specialCheck": "⚠️ Verificare licenze e asset Xiaomi prima di qualsiasi upload",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-hyperos-4-launcher/HyperOS-4-Launcher-96.0.0.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiquar-gaming",
+    "title": "Nexiquar Gaming",
+    "description": "App Nexiquar Gaming scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "🎮",
+    "version": "1.3.0",
+    "platform": "Android (da verificare)",
+    "category": "Giochi",
+    "files": [
+      "Nexiquar-Gaming-1.3.0.apk"
+    ],
+    "status": "⚠️ controllo speciale prima di archive.org",
+    "specialCheck": "⚠️ Verificare licenze e asset Xiaomi prima di qualsiasi upload",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-gaming/Nexiquar-Gaming-1.3.0.apk"
+  },
+  {
+    "identifier": "nexiquar-nexiquar-os",
+    "title": "Nexiquar OS",
+    "description": "Sistema Nexiquar OS scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "💿",
+    "version": "0.1",
+    "platform": "Da verificare",
+    "category": "Sistemi",
+    "files": [
+      "Nexiquar-OS-0.1.zip"
+    ],
+    "status": "pacchetto e piattaforma da raccogliere, poi caricare su archive.org",
+    "specialCheck": "Verificare licenze componenti inclusi",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-os/Nexiquar-OS-0.1.zip"
+  },
+  {
+    "identifier": "nexiquar-nexiremote-band-10",
+    "title": "NexiRemote per Band 10",
+    "description": "App NexiRemote per Band 10, da installare sul dispositivo.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "⌚",
+    "version": "—",
+    "platform": "Band 10",
+    "category": "Wearable",
+    "files": [
+      "NexiRemote-Band-10.zip"
+    ],
+    "status": "pacchetto e versione da raccogliere, poi caricare su archive.org",
+    "specialCheck": "",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiremote-band-10/NexiRemote-Band-10.zip"
+  },
+  {
+    "identifier": "nexiquar-chatai",
+    "title": "ChatAI",
+    "description": "App ChatAI Nexiquar scaricabile.",
+    "creator": "Nexiquar",
+    "mediatype": "software",
+    "collection": "opensource_software",
+    "icon": "💬",
+    "version": "—",
+    "platform": "Da verificare",
+    "category": "App AI",
+    "files": [
+      "ChatAI.zip"
+    ],
+    "status": "pacchetto, versione e piattaforma da raccogliere, poi caricare su archive.org",
+    "specialCheck": "Verificare assenza chiavi API incorporate",
+    "archiveUrl": "",
+    "downloadUrl": "",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-chatai/ChatAI.zip"
+  }
+]
