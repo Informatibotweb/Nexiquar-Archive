@@ -2,14 +2,14 @@
 
 Regola: **solo app/tool scaricabili da installare e avviare su dispositivi**. Niente siti web semplici, niente tool solo-web.
 
-Nessun upload è stato fatto da questa preparazione. Ahmed deve accedere una volta all'account Nexiquar di archive.org (mai password in chat). Prima di ogni upload: annuncio Musa↔Bangboo, controllo segreti/token/chiavi, licenze, dimensione, icona e nome. Dopo upload: incollare link diretto in `site/catalog.js` (`downloadUrl` + `archiveUrl`), commit, verifica card live.
+Upload verificati su archive.org: Nexiquar Live Subtitles, LunaLauncher e NX Remote WebRTC. Ahmed ha già effettuato l'accesso all'account Nexiquar di archive.org (mai password in chat). Prima di ogni upload: annuncio Musa↔Bangboo, controllo segreti/token/chiavi, licenze, dimensione, icona e nome. Dopo upload: incollare link diretto in `site/catalog.js` (`downloadUrl` + `archiveUrl`), commit, verifica card live.
 
 ## Pacchetti da caricare (22)
 
-1. [ ] **Nexiquar Live Subtitles** v1.0.0 · Chrome / Chromium · icona 💬 · file `nexiquar-live-subtitles.zip` · identifier `nexiquar-nexiquar-live-subtitles` · stato: pronto da caricare su archive.org
-2. [ ] **LunaLauncher** v3.1 · Android · icona 🌙 · file `LunaLauncher.apk` · identifier `nexiquar-lunalauncher` · stato: pronto da caricare su archive.org
+1. [x] **Nexiquar Live Subtitles** v1.0.0 · Chrome / Chromium · icona 💬 · file `nexiquar-live-subtitles.zip` · identifier `nexiquar-live-subtitles` · stato: disponibile su archive.org · download https://archive.org/download/nexiquar-live-subtitles/nexiquar-live-subtitles.zip · item https://archive.org/details/nexiquar-live-subtitles
+2. [x] **LunaLauncher** v3.1 · Android · icona 🌙 · file `LunaLauncher.apk` · identifier `nexiquar-lunalauncher` · stato: disponibile su archive.org · download https://archive.org/download/nexiquar-lunalauncher/LunaLauncher.apk · item https://archive.org/details/nexiquar-lunalauncher
 3. [ ] **NexiCarte** v1.9.0 · Android · icona 💳 · file `NexiCarte-1.9.0-Android.apk` · identifier `nexiquar-nexicarte` · stato: download diretto disponibile, da caricare anche su archive.org
-4. [ ] **NX Remote** vprototipo WebRTC · macOS · icona 🖥️ · file `NX-Remote-WebRTC.zip` · identifier `nexiquar-nx-remote` · stato: pronto da caricare su archive.org · Verificare pacchetto senza segreti/config personali
+4. [x] **NX Remote** vprototipo WebRTC · macOS · icona 🖥️ · file `NX-Remote-WebRTC.zip` · identifier `nexiquar-nx-remote-webrtc` · stato: disponibile su archive.org · download https://archive.org/download/nexiquar-nx-remote-webrtc/NX-Remote-WebRTC.zip · item https://archive.org/details/nexiquar-nx-remote-webrtc
 5. [ ] **Nexibot: Caccia alle Orbite** v9.1.2 · Android · icona 🤖 · file `Nexibot-Caccia-alle-Orbite-9.1.2.apk` · identifier `nexiquar-nexibot-caccia-alle-orbite` · stato: pacchetto da raccogliere e caricare su archive.org
 6. [ ] **Nexiquar Launcher** v1.4.3 · Android · icona 🚀 · file `Nexiquar-Launcher-1.4.3.apk` · identifier `nexiquar-nexiquar-launcher` · stato: pacchetto da raccogliere e caricare su archive.org
 7. [ ] **Nexiquar Store (app)** v1.4.0 · Android · icona 🛍️ · file `Nexiquar-Store-1.4.0.apk` · identifier `nexiquar-nexiquar-store-app` · stato: pacchetto da raccogliere e caricare su archive.org

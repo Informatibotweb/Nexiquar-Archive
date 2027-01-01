@@ -1,6 +1,6 @@
 [
   {
-    "identifier": "nexiquar-nexiquar-live-subtitles",
+    "identifier": "nexiquar-live-subtitles",
     "title": "Nexiquar Live Subtitles",
     "description": "Estensione Chrome: sottotitoli live dall'audio, gratis e on-device, turco → croato. Si scarica lo ZIP e si carica in Chrome.",
     "creator": "Nexiquar",
@@ -13,11 +13,11 @@
     "files": [
       "nexiquar-live-subtitles.zip"
     ],
-    "status": "pronto da caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nexiquar-live-subtitles/nexiquar-live-subtitles.zip"
+    "archiveUrl": "https://archive.org/details/nexiquar-live-subtitles",
+    "downloadUrl": "https://archive.org/download/nexiquar-live-subtitles/nexiquar-live-subtitles.zip",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-live-subtitles/nexiquar-live-subtitles.zip"
   },
   {
     "identifier": "nexiquar-lunalauncher",
@@ -33,10 +33,10 @@
     "files": [
       "LunaLauncher.apk"
     ],
-    "status": "pronto da caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "",
-    "archiveUrl": "",
-    "downloadUrl": "",
+    "archiveUrl": "https://archive.org/details/nexiquar-lunalauncher",
+    "downloadUrl": "https://archive.org/download/nexiquar-lunalauncher/LunaLauncher.apk",
     "directDownloadPattern": "https://archive.org/download/nexiquar-lunalauncher/LunaLauncher.apk"
   },
   {
@@ -60,7 +60,7 @@
     "directDownloadPattern": "https://archive.org/download/nexiquar-nexicarte/NexiCarte-1.9.0-Android.apk"
   },
   {
-    "identifier": "nexiquar-nx-remote",
+    "identifier": "nexiquar-nx-remote-webrtc",
     "title": "NX Remote",
     "description": "App/pacchetto per controllare il Mac da altri dispositivi, password permanente.",
     "creator": "Nexiquar",
@@ -73,11 +73,11 @@
     "files": [
       "NX-Remote-WebRTC.zip"
     ],
-    "status": "pronto da caricare su archive.org",
+    "status": "disponibile su archive.org",
     "specialCheck": "Verificare pacchetto senza segreti/config personali",
-    "archiveUrl": "",
-    "downloadUrl": "",
-    "directDownloadPattern": "https://archive.org/download/nexiquar-nx-remote/NX-Remote-WebRTC.zip"
+    "archiveUrl": "https://archive.org/details/nexiquar-nx-remote-webrtc",
+    "downloadUrl": "https://archive.org/download/nexiquar-nx-remote-webrtc/NX-Remote-WebRTC.zip",
+    "directDownloadPattern": "https://archive.org/download/nexiquar-nx-remote-webrtc/NX-Remote-WebRTC.zip"
   },
   {
     "identifier": "nexiquar-nexibot-caccia-alle-orbite",
